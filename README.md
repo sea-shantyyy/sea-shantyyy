@@ -2,8 +2,9 @@
 <p align="center">
    ͝ ⏝𝅄︶ ͝ ⏝ ⊹ ⏝ ͝ ︶𝅄⏝ ͝  ͝ ⏝𝅄︶ ͝ ⏝ ⊹ ⏝ ͝ ︶𝅄⏝ ͝  ͝ ⏝𝅄︶ ͝ ⏝ ͝
 </p>
+
 <p align="center">
-   Please block puppipilled & housepilled. Do not click on ANY links on his profile, do not try to talk to him. He is a proshipper sh*tacon that encourages self harm and posts gore. Do NOT interact with him and stay safe.
+   DECORATE MY TREEᵎᵎ I don't care if you don't know me, just write something for fun :]] https://decomytree.net/t/P8GA8Z
 </p>
 
 <p align="center">
@@ -137,6 +138,9 @@
 
 </p>
 </details>
+<p align="center">
+   Please block puppipilled & housepilled. Do not click on ANY links on his profile, do not try to talk to him. He is a proshipper sh*tacon that encourages self harm and posts gore. Do NOT interact with him and stay safe.
+</p>
 
 <p align="center">
    ͝ ⏝𝅄︶ ͝ ⏝ ⊹ ⏝ ͝ ︶𝅄⏝ ͝  ͝ ⏝𝅄︶ ͝ ⏝ ⊹ ⏝ ͝ ︶𝅄⏝ ͝  ͝ ⏝𝅄︶ ͝ ⏝ ͝
