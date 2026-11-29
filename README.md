@@ -4,10 +4,6 @@
 </p>
 
 <p align="center">
-   DECORATE MY TREEᵎᵎ I don't care if you don't know me, just write something for fun :]] https://decomytree.net/t/P8GA8Z
-</p>
-
-<p align="center">
   <a href="https://shanletskty.straw.page/">
     <img width="160" height="40" src="https://file.garden/au1asPGbEpA_fc0k/Untitled342_20261114231101.png"/>
   </a>
