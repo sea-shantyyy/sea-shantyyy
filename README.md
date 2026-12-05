@@ -7,5 +7,5 @@
 
 <p align="center">
    <img width="230" height="50" src="https://64.media.tumblr.com/4fa51ebdda92e4ba837f415da1974a4a/8beca33a468bac0e-fd/s1280x1920/7d34caa9b3cbbac6f961772642d15bda7aa75a9a.pnj" />
-   <img width="230" height="50" src="https://64.media.tumblr.com/176ae4c846275da0acb7e59f6e5f6ed2/7e7a17c822ba5eec-e2/s500x750/8db58574948e4c6db827dadd432b533699701058.jpg" />
+   <img width="230" height="50" src="https://64.media.tumblr.com/1ed33a9adaaba078d57695588f9eff80/917509a410ac7cf9-30/s540x810/a2319497298c2df9efbca7cafa7df6aed3df6ac2.pnj" />
 </p>
