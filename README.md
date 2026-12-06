@@ -14,6 +14,47 @@ Hio, I'm Tela/Shanty! I also happily respond to Shedletsky, Telamon, Sevenless a
 
 I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I can tend to be a little awkward if you're not already close. If I'm already with friends I'd prefer you don't interact but I don't have that big of an issue with it.
 
+</p>
+</details>
+<div align="center">
+<details>
+  <summary>
+    ┆Titles and Awards
+  </summary>
+<div align= "center">
+   -----------------------------------------
+   
+   ✧ **Shedletsky of Pony Town** ┆ 
+   <a href="https://github.com/pt-fashion"> PT-Fashion</a>, 
+   <a href="https://github.com/pt-nominations"> PT-Nominations</a>, 
+   <a href="https://github.com/casinotown"> Casinotown,</a>
+   <a href="https://github.com/forsakentown"> Forsakentown,</a>
+   <a href="https://github.com/charactersofpt"> Charactersofpt,</a>
+   <a href="https://github.com/pt-of-forsaken"> PT-of-Forsaken</a>
+
+   ✧ **Shedletsky/Telamon of Pony Town** ┆ 
+   <a href="https://github.com/daggerstruckmage"> Daggerstruckmage,</a>
+   <a href="https://github.com/pt-of-awesomeness"> PT-of-Awesomeness</a>
+   
+   ✧ **Telamon of Pony Town** ┆
+   <a href="https://github.com/ponychievements"> Ponychievements,</a>
+   <a href="https://github.com/ponytown-nominations"> Ponytown-nominations</a>
+   
+   ✧ **SonofSevenless of Pony Town** ┆ 
+   <a href="https://github.com/the-tempist"> The-Tempist</a>
+
+   ✧ **Shedletsky/Telamon's Biggest Fan** ┆ 
+   <a href="https://github.com/fans-town"> Fans-Town</a>
+
+   ✧ **Shedletsky Heavy Fictkin/Kin** ┆ 
+   <a href="https://github.com/pt-heavyfictkin"> PT-Heavyfictkin</a>
+
+   ---
+   
+</details>
+
+
+
 <!--INFO-->
 <div align="center">
 <details>
