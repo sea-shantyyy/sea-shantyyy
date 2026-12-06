@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-   Redoing readme soon, bear with me and my lovely info dump below...
+   Redoing my readme soon, bear with me and my lovely info dump below...
 </p>
 <p align="center">
    𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
