@@ -6,16 +6,26 @@
    Redoing readme soon, bear with me and my lovely info dump below...
 </p>
 <p align="center">
-   𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
+   𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
 </p>
 
-I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I can tend to be a little awkward if you're not already close.
-
-My boundaries and yumes are in my pronouns.cc, please check it out!
-
-Hio, I'm Tela/Shanty! I also happily respond to Shedletsky, Telamon, Sevenless, and Andrew. I'm constelic, so I end up adopting the identities and personalities of the characters I relate heavily to, resulting in me fictionlinking with them while often switching who I present myself as as a coping mechanism.
+Hio, I'm Tela/Shanty! I also happily respond to Shedletsky, Telamon, Sevenless and Andrew. I have extra names and all of my boundaries in my pronouns.cc, please go check it out before interacting!
 
 
-I heavily link with the characters mentioned prior, so yumes/doubles/fictionkins please interact with caution! I will typically always present as all of these characters at least partially, so don't be afraid to address me as such (I honestly love it)!
+I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I can tend to be a little awkward if you're not already close. If I'm already with friends I'd prefer you don't interact but I don't have that big of an issue with it.
+
+<!--INFO-->
+<div align="center">
+<details>
+  <summary>
+    ┆Identity/Constellic Info
+  </summary>
+<div align= "center">
+   -----------------------------------------
+
+I'm constelic, so I end up adopting the identities and personalities of the characters I relate heavily to, resulting in me fictionlinking with them while often switching who I present myself as as a coping mechanism.
+
+
+I heavily link with the Shedletsky, Telamon, Sevenless and Andrew, so yumes/doubles/fictionkins please interact with caution! I will typically always present as all of these characters at least partially, so don't be afraid to address me as such (I honestly love it)!
 
 I link less-so with 1x1x1x1, 11808, Slasher, Sans, Player, and Noli, however theh fluxuate. If you see me presenting as them via a skin, profile picture, etc., doubles please interact with caution!
