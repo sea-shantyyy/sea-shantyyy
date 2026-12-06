@@ -9,3 +9,13 @@
    Redoing readme soon, bear with me...
 </p>
 
+<!--INFO-->
+<div align="center">
+<details>
+  <summary>
+    ┆Basic Info!
+  </summary>
+<div align= "center">
+   -----------------------------------------
+
+   ✧ Hio, I'm Shanty/Tela! But you can also call me Shedletsky, Telamon, Andrew, or any other of my fictionlinks'/copinglinks' names. 
