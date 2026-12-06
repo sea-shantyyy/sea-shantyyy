@@ -9,19 +9,11 @@
    Redoing readme soon, bear with me...
 </p>
 
-<!--INFO-->
-<div align="center">
-<details>
-  <summary>
-    ┆Basic Info!
-  </summary>
-<div align= "center">
-   -----------------------------------------
+Hio, I'm Tela/Shanty! You can also call me Shedletsky, Telamon, Andrew, or any other of my fictionlinks' names. I'm constelic, so I end up collecting the identities and personalities of the characters I relate heavily to, resulting in me fictionlinking with them in varying intensities and often switching who I present myself as.
 
-   ✧ Hio, I'm Shanty/Tela! But you can also call me Shedletsky, Telamon, Andrew, or any other of my fictionlinks'/copinglinks' names. 
-   
-   ✧ Admittedly I have a ton of kins, but I heavykin or fictionlink with Shedletsky/Telamon, SonofSevenless and Andrew.
-   
-   ✧ My boundaries and DNI list are all in my Pronouns.cc, so please look at that!
+I heavily link with Shedletsky, Telamon, SonofSevenless and Andrew, so yumes, doubles, and fictionkins please IWC. I also respond to any of these names (and honestly appreciate it)
+I link less-so with 1x1x1x1, Slasher, Sans, Player, and Noli, however they fluxuate. If I'm using any of these to represent myself please IWC if you're a double!
 
-   ✧ I'm pretty sociable, but still IWC unless I know you well, especially if you're a minor! 
+I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I can tend to be a little awkward if you're not already close.
+
+My boundaries and yumes are in my pronouns.cc, please check it out!
