@@ -19,3 +19,9 @@
    -----------------------------------------
 
    ✧ Hio, I'm Shanty/Tela! But you can also call me Shedletsky, Telamon, Andrew, or any other of my fictionlinks'/copinglinks' names. 
+   
+   ✧ Admittedly I have a ton of kins, but I heavykin or fictionlink with Shedletsky/Telamon, SonofSevenless and Andrew.
+   
+   ✧ My boundaries and DNI list are all in my Pronouns.cc, so please look at that!
+
+   ✧ I'm pretty sociable, but still IWC unless I know you well, especially if you're a minor! 
