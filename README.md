@@ -5,6 +5,9 @@
 <p align="center">
    Redoing readme soon, bear with me and my lovely info dump below...
 </p>
+<p align="center">
+   𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
+</p>
 
 I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I can tend to be a little awkward if you're not already close.
 
