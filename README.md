@@ -18,7 +18,7 @@ WIP!
         <img src="https://file.garden/au1asPGbEpA_fc0k/Untitled451_20261207010907.png" width="100%" style="max-width: 20px; display: block; margin-bottom: 15px;">
       </a>
       <a href="https://sea-shanty.atabook.org/">
-        <img src="https://file.garden/au1asPGbEpA_fc0k/Untitled451_20261207010948.png" alt="Screenshot_2026-08-12_5 17 27_AM-removebg-preview" width="100%" style="max-width: 20px; display: block;">
+        <img src="https://file.garden/au1asPGbEpA_fc0k/Untitled451_20261207164130.png" alt="Screenshot_2026-08-12_5 17 27_AM-removebg-preview" width="100%" style="max-width: 20px; display: block;">
       </a>
     </td>
   </tr>
