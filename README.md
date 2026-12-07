@@ -11,7 +11,7 @@
 
 Hio, I'm Tela/Shanty! I also happily respond to Shedletsky, Telamon, Sevenless and Andrew. I have extra names and all of my boundaries in my pronouns.cc, please go check it out before interacting!
 
-Please don't steal skins and ask to take inspo, I'm alright with some avatars but others I'm not. Thank you!
+Please don't steal skins and ask to take inspo. If I'm not with friends assume I'm off-tab and w2i!
 
 I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I can tend to be a little awkward if you're not already close. If I'm already with friends I'd prefer you don't interact but I don't have that big of an issue with it.
 
