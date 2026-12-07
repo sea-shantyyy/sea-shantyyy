@@ -8,9 +8,9 @@ Wip, be patient...
       </a>
     </td>
     <!-- Space  -->
-    <td width="5%"></td>
+    <td width="2%"></td>
     <!-- Stacked -->
-    <td valign="middle" width="15%" align="center">
+    <td valign="middle" width="20%" align="center">
       <a href="https://guns.lol/sea_shanty">
         <img src="https://file.garden/au1asPGbEpA_fc0k/Untitled451_20261207010925.png"  width="100%" style="max-width: 20px; display: block; margin-bottom: 15px;">
       </a>
