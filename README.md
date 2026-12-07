@@ -9,7 +9,7 @@
    𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
 </p>
 
-Hio, I'm Tela/Shanty! I also happily respond to Shedletsky, Telamon, Sevenless and Andrew. I have extra names and all of my boundaries in my pronouns.cc, please go check it out before interacting!
+Hio, I'm Tela/Shanty! I also happily respond to Shedletsky, Telamon, Sevenless and Andrew. I have all of my boundaries in my pronouns.cc, please go check it out before interacting!
 
 Please don't steal skins and ask to take inspo. If usually only play PT with friends, so if I'm not with anyone I'm most likely off-tab and w2i!
 
