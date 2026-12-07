@@ -10,7 +10,7 @@
    <img width="450" height="300" src="https://file.garden/au1asPGbEpA_fc0k/Screenshot_20261206_215054_TikTok.jpg" />
 </p>
 <p align="center">
-   𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
+   𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
 </p>
 
 Hio, I'm Tela/Shanty! I also happily respond to Shedletsky, Telamon, Sevenless and Andrew. I have all of my boundaries in my pronouns.cc, please go check it out before interacting!
