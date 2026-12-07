@@ -40,6 +40,7 @@ I'm pretty sociable, but if I don't know you please interact with caution! I lov
    ✧ **Shedletsky/Telamon of Pony Town** ┆ 
    <a href="https://github.com/daggerstruckmage"> Daggerstruckmage,</a>
    <a href="https://github.com/pt-of-awesomeness"> PT-of-Awesomeness</a>
+      <a href="https://github.com/juminotown"> Juminotown,</a>
    
    ✧ **Telamon of Pony Town** ┆
    <a href="https://github.com/ponychievements"> Ponychievements,</a>
