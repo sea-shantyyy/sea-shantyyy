@@ -7,9 +7,6 @@
 </p>
 
 <p align="center">
-   <img width="450" height="300" src="https://file.garden/au1asPGbEpA_fc0k/Untitled446_20261206221826.png" />
-</p>
-<p align="center">
    𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
 </p>
 
