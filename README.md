@@ -5,6 +5,10 @@
 <p align="center">
    Redoing my readme soon, so bear with me and my lovely info dump...
 </p>
+
+<p align="center">
+   <img width="450" height="300" src="https://file.garden/au1asPGbEpA_fc0k/Screenshot_20261206_215054_TikTok.jpg" />
+</p>
 <p align="center">
    𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
 </p>
