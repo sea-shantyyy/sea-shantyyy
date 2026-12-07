@@ -1,4 +1,4 @@
-Wip, be patient...
+WIP!
 
 <table border="0" cellpadding="0" cellspacing="0" width="50%">
   <tr>
@@ -8,7 +8,7 @@ Wip, be patient...
       </a>
     </td>
     <!-- Space  -->
-    <td width="2%"></td>
+    <td width="1%"></td>
     <!-- Stacked -->
     <td valign="middle" width="20%" align="center">
       <a href="https://guns.lol/sea_shanty">
