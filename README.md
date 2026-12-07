@@ -1,7 +1,76 @@
-Remaking my readme, so bear with my and my wonderful info dump...
+<p align="center">
+   <a href="https://hits.sh/github.com/sea-shantyyy/"><img alt="Hits" src="https://hits.sh/github.com/sea-shantyyy.svg?label=%E2%99%A1&color=eda026&labelColor=d3432d"/></a>
+</p>
+
+<p align="center">
+   Redoing my readme soon, so bear with me and my lovely info dump...
+</p>
+
+<p align="center">
+   𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
+</p>
 
 Hio, I'm Tela/Shanty! I also happily respond to Shedletsky, Telamon, Sevenless and Andrew. I have all of my boundaries in my pronouns.cc, please go check it out before interacting!
 
-Don't steal my skins and please ask to take inspo. If usually only get online when I'm with friends, so if I'm not with anyone I'm most likely off-tab and w2i!
+Please don't steal skins and ask to take inspo. If usually only play PT with friends, so if I'm not with anyone I'm most likely off-tab and w2i!
 
-I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I can tend to be a little awkward if you're not already close. If I'm already with friends I'd prefer you don't interact but I don't mind.
+I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I can tend to be a little awkward if you're not already close. If I'm already with friends I'd prefer you don't interact but I don't have that big of an issue with it.
+
+</p>
+</details>
+<div align="center">
+<details>
+  <summary>
+    ┆Titles and Awards
+  </summary>
+<div align= "center">
+   -----------------------------------------
+   
+   ✧ **Shedletsky of Pony Town** ┆ 
+   <a href="https://github.com/pt-fashion"> PT-Fashion</a>, 
+   <a href="https://github.com/pt-nominations"> PT-Nominations</a>, 
+   <a href="https://github.com/casinotown"> Casinotown,</a>
+   <a href="https://github.com/forsakentown"> Forsakentown,</a>
+   <a href="https://github.com/charactersofpt"> Charactersofpt,</a>
+   <a href="https://github.com/pt-of-forsaken"> PT-of-Forsaken</a>
+
+   ✧ **Shedletsky/Telamon of Pony Town** ┆ 
+   <a href="https://github.com/daggerstruckmage"> Daggerstruckmage,</a>
+   <a href="https://github.com/pt-of-awesomeness"> PT-of-Awesomeness</a>
+      <a href="https://github.com/juminotown"> Juminotown,</a>
+   
+   ✧ **Telamon of Pony Town** ┆
+   <a href="https://github.com/ponychievements"> Ponychievements,</a>
+   <a href="https://github.com/ponytown-nominations"> Ponytown-nominations</a>
+   <a href="https://github.com/marvelous-pt"> Marvelous-PT,</a>
+   
+   ✧ **SonofSevenless of Pony Town** ┆ 
+   <a href="https://github.com/the-tempist"> The-Tempist</a>
+
+   ✧ **Shedletsky/Telamon's Biggest Fan** ┆ 
+   <a href="https://github.com/fans-town"> Fans-Town</a>
+
+   ✧ **Shedletsky Heavy Fictkin/Kin** ┆ 
+   <a href="https://github.com/pt-heavyfictkin"> PT-Heavyfictkin</a>
+
+   ---
+   
+</details>
+
+
+
+<!--INFO-->
+<div align="center">
+<details>
+  <summary>
+    ┆Identity/Constellic Info
+  </summary>
+<div align= "center">
+   -----------------------------------------
+
+I'm constelic, so I end up adopting the identities and personalities of the characters I relate heavily to, resulting in me fictionlinking with them while often switching who I present myself as as a coping mechanism.
+
+
+I heavily link with the Shedletsky, Telamon, SonofSevenless and Andrew, so yumes/doubles/fictionkins please interact with caution! I will typically always present as all of these characters at least partially, so don't be afraid to address me as such (I honestly love it)!
+
+I link less-so with 1x1x1x1, 11808, Slasher, Sans, Player, and Noli, however theh fluxuate. If you see me presenting as them via a skin, profile picture, etc., doubles please interact with caution!
