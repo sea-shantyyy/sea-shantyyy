@@ -14,7 +14,7 @@ Hio, I'm Tela/Shanty! I also happily respond to Shedletsky, Telamon, Sevenless a
 
 Please don't steal skins and ask to take inspo. If usually only play PT with friends, so if I'm not with anyone I'm most likely off-tab and w2i!
 
-I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I can tend to be a little awkward if you're not already close.
+I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I might be a little awkward if you're not already close.
 
 </p>
 </details>
