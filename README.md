@@ -16,6 +16,8 @@ Please don't steal skins and ask to take inspo. If usually only play PT with fri
 
 I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I might be a little awkward if you're not already close.
 
+I'm starting to get into dandy's world (I know I'm late to the party wow...) but I'm not really in the fandom, I just like the game. I don't play forsaken as much anymore, I've sort of lost interest in playing it but I still love the characters and the lore. As for block tales... I'm waiting devs... where's my next chapter...
+
 </p>
 </details>
 <div align="center">
@@ -73,4 +75,4 @@ I'm constelic, so I end up adopting the identities and personalities of the char
 
 I heavily link with the Shedletsky, Telamon, SonofSevenless and Andrew, so yumes/doubles/fictionkins please interact with caution! I will typically always present as all of these characters at least partially, so don't be afraid to address me as such (I honestly love it)!
 
-I link less-so with 1x1x1x1, 11808, Slasher, Sans, Player, and Noli, however theh fluxuate. If you see me presenting as them via a skin, profile picture, etc., doubles please interact with caution!
+I link less-so with 1x1x1x1, 11808, Slasher, Sans, Player, Bobette and Noli, however theh fluxuate. If you see me presenting as them via a skin, profile picture, etc., doubles please interact with caution!
