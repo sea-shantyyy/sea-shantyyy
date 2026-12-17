@@ -16,7 +16,7 @@ Please don't steal skins and ask to take inspo. If usually only play PT with fri
 
 I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I might be a little awkward if you're not already close.
 
-I'm starting to get into dandy's world (I know I'm late to the party wow...) but I'm not really in the fandom, I just like the game. I don't play forsaken as much anymore, I've sort of lost interest in playing it but I still love the characters and the lore. As for block tales... I'm waiting devs... where's my next chapter...
+Games/Fandoms: I'm starting to get into dandy's world (I know I'm late to the party...) but I'm not really in the fandom, I just like the game and characters. I don't play forsaken as much anymore, I've sort of lost interest in playing it-- but I still love the characters and the lore. As for block tales... I'm waiting devs... where's my next chapter...
 
 </p>
 </details>
