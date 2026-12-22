@@ -10,7 +10,7 @@
    𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
 </p>
 
-Hio, I'm Tela/Shanty! I also happily respond to Shedletsky, Telamon, Sevenless and Andrew. I have all of my boundaries in my pronouns.cc, please go check it out before interacting!
+Hio, I'm Tela/Shanty! I also happily respond to Shedletsky, Telamon, Sevenless, Bobette and Andrew. I have all of my boundaries in my pronouns.cc, please go check it out before interacting!
 
 Please don't steal skins and ask to take inspo. If usually only play PT with friends, so if I'm not with anyone I'm most likely off-tab and w2i!
 
@@ -73,6 +73,6 @@ Games/Fandoms: I'm starting to get into dandy's world (I know I'm late to the pa
 I'm constelic, so I end up adopting the identities and personalities of the characters I relate heavily to, resulting in me fictionlinking with them while often switching who I present myself as as a coping mechanism.
 
 
-I heavily link with the Shedletsky, Telamon, SonofSevenless and Andrew, so yumes/doubles/fictionkins please interact with caution! I will typically always present as all of these characters at least partially, so don't be afraid to address me as such (I honestly love it)!
+I heavily link with the Shedletsky, Telamon, SonofSevenless Bobette and Andrew, so yumes/doubles/fictionkins please interact with caution! I will typically always present as all of these characters at least partially, so don't be afraid to address me as such (I honestly love it)!
 
-I link less-so with 1x1x1x1, 11808, Slasher, Sans, Player, Bobette and Noli, however theh fluxuate. If you see me presenting as them via a skin, profile picture, etc., doubles please interact with caution!
+I link less-so with 1x1x1x1, 11808, Slasher, Sans, Player, Blot and Noli, however they fluxuate. If you see me presenting as them via a skin, profile picture, etc., doubles please interact with caution!
