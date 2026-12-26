@@ -5,11 +5,11 @@
    𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
 </p>
 
-Hio, I'm Tela/Shanty! I also happily respond to Shedletsky, Telamon, Sevenless, Bobette and Andrew. I have all of my boundaries in my pronouns.cc, please go check it out before interacting!
+𝙷𝚒𝚘, 𝙸'𝚖 𝚃𝚎𝚕𝚊/𝚂𝚑𝚊𝚗𝚝𝚢! 𝙸 𝚊𝚕𝚜𝚘 𝚑𝚊𝚙𝚙𝚒𝚕𝚢 𝚛𝚎𝚜𝚙𝚘𝚗𝚍 𝚝𝚘 𝚂𝚑𝚎𝚍𝚕𝚎𝚝𝚜𝚔𝚢, 𝚃𝚎𝚕𝚊𝚖𝚘𝚗, 𝚂𝚎𝚟𝚎𝚗𝚕𝚎𝚜𝚜, 𝙱𝚘𝚋𝚎𝚝𝚝𝚎 𝚊𝚗𝚍 𝙰𝚗𝚍𝚛𝚎𝚠. 𝙸 𝚑𝚊𝚟𝚎 𝚊𝚕𝚕 𝚘𝚏 𝚖𝚢 𝚋𝚘𝚞𝚗𝚍𝚊𝚛𝚒𝚎𝚜 𝚒𝚗 𝚖𝚢 𝚙𝚛𝚘𝚗𝚘𝚞𝚗𝚜.𝚌𝚌, 𝚙𝚕𝚎𝚊𝚜𝚎 𝚐𝚘 𝚌𝚑𝚎𝚌𝚔 𝚒𝚝 𝚘𝚞𝚝 𝚋𝚎𝚏𝚘𝚛𝚎 𝚒𝚗𝚝𝚎𝚛𝚊𝚌𝚝𝚒𝚗𝚐!  
 
-Please don't steal skins and ask to take inspo. If usually only play PT with friends, so if I'm not with anyone I'm most likely off-tab and w2i!
+𝙿𝚕𝚎𝚊𝚜𝚎 𝚍𝚘𝚗'𝚝 𝚜𝚝𝚎𝚊𝚕 𝚜𝚔𝚒𝚗𝚜 𝚊𝚗𝚍 𝚊𝚜𝚔 𝚝𝚘 𝚝𝚊𝚔𝚎 𝚒𝚗𝚜𝚙𝚘. 𝙸𝚏 𝚞𝚜𝚞𝚊𝚕𝚕𝚢 𝚘𝚗𝚕𝚢 𝚙𝚕𝚊𝚢 𝙿𝚃 𝚠𝚒𝚝𝚑 𝚏𝚛𝚒𝚎𝚗𝚍𝚜, 𝚜𝚘 𝚒𝚏 𝙸'𝚖 𝚗𝚘𝚝 𝚠𝚒𝚝𝚑 𝚊𝚗𝚢𝚘𝚗𝚎 𝙸'𝚖 𝚖𝚘𝚜𝚝 𝚕𝚒𝚔𝚎𝚕𝚢 𝚘𝚏𝚏-𝚝𝚊𝚋 𝚊𝚗𝚍 𝚠𝟸𝚒! 
 
-I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I might be a little awkward if you're not already close.
+𝙸'𝚖 𝚙𝚛𝚎𝚝𝚝𝚢 𝚜𝚘𝚌𝚒𝚊𝚋𝚕𝚎, 𝚋𝚞𝚝 𝚒𝚏 𝙸 𝚍𝚘𝚗'𝚝 𝚔𝚗𝚘𝚠 𝚢𝚘𝚞 𝚙𝚕𝚎𝚊𝚜𝚎 𝚒𝚗𝚝𝚎𝚛𝚊𝚌𝚝 𝚠𝚒𝚝𝚑 𝚌𝚊𝚞𝚝𝚒𝚘𝚗! 𝙸 𝚕𝚘𝚟𝚎 𝚖𝚊𝚔𝚒𝚗𝚐 𝚗𝚎𝚠 𝚏𝚛𝚒𝚎𝚗𝚍𝚜 𝚊𝚗𝚍 𝚖𝚘𝚘𝚝𝚜 𝚋𝚞𝚝 𝙸 𝚖𝚒𝚐𝚑𝚝 𝚋𝚎 𝚊 𝚕𝚒𝚝𝚝𝚕𝚎 𝚊𝚠𝚔𝚠𝚊𝚛𝚍 𝚒𝚏 𝚢𝚘𝚞'𝚛𝚎 𝚗𝚘𝚝 𝚊𝚕𝚛𝚎𝚊𝚍𝚢 𝚌𝚕𝚘𝚜𝚎.
 
 </p>
 </details>
