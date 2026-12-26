@@ -69,7 +69,7 @@
 I'm constelic, so I end up adopting the identities and personalities of the characters I relate heavily to, resulting in me fictionlinking with them while often switching who I present myself as as a coping mechanism.
 
 
-I heavily link with the Shedletsky, Telamon, SonofSevenless, Bobette and Andrew, so yumes/doubles/fictionkins please interact with caution! I will typically always present as all of these characters at least partially, so don't be afraid to address me as such (I honestly love it)!
+I heavily link with Shedletsky, Telamon, SonofSevenless, Bobette and Andrew, so yumes/doubles/fictionkins please interact with caution! I will typically always present as all of these characters at least partially, so don't be afraid to address me as such (I honestly love it)!
 
 I link less-so with 1x1x1x1, 11808, Slasher, Sans, Player, Blot and Noli, however they fluxuate. If you see me presenting as them via a skin, profile picture, etc., doubles please interact with caution!
 
