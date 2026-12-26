@@ -1,4 +1,7 @@
 <p align="center">
+   <img width="1500" height="80" src="https://files.catbox.moe/ufnvek.jpg" />
+</p>
+<p align="center">
    ᕼOᑭEᖴᑌᒪᒪY ᖇEᗪOIᑎG ᗰY ᖇEᗩᗪᗰE ꇙOOᑎ, ꇙO ᗷEᗩᖇ ᗯITᕼ ᗰE ᗩᑎᗪ ᗰY ᒪOᐯEᒪY IᑎᖴO ᗪᑌᗰᑭ ᗯᕼIᒪꇙT I ᖴIᑎᗪ TIᗰE...
 </p>
 <p align="center">
