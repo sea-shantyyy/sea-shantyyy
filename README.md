@@ -16,7 +16,7 @@
 <div align="center">
 <details>
   <summary>
-    ┆𝐓𝐢𝐭𝐥𝐞𝐬 𝐚𝐧𝐝 𝐀𝐰𝐚𝐫𝐝𝐬
+    ┆꓄𝚒tᥣᥱs ᥲᥒd ꋬwᥲrds
   </summary>
 <div align= "center">
    -----------------------------------------
