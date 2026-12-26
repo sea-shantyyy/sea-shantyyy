@@ -76,7 +76,7 @@ I link less-so with 1x1x1x1, 11808, Slasher, Sans, Player, Blot and Noli, howeve
 </details>
 
 <p align="center">
-   <img width="330" height="205" src="https://file.garden/au1asPGbEpA_fc0k/Screenshot_20261226_015738_TikTok.jpg" />
+   <img width="330" height="220" src="https://file.garden/au1asPGbEpA_fc0k/Screenshot_20261226_015738_TikTok.jpg" />
 </p>
 <p align="center">
    <img width="1500" height="80" src="https://files.catbox.moe/ufnvek.jpg" />
