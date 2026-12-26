@@ -2,7 +2,7 @@
    <img width="1500" height="80" src="https://files.catbox.moe/ufnvek.jpg" />
 </p>
 <p align="center">
-   ᕼOᑭEᖴᑌᒪᒪY ᖇEᗪOIᑎG ᗰY ᖇEᗩᗪᗰE ꇙOOᑎ, ꇙO ᗷEᗩᖇ ᗯITᕼ ᗰE ᗩᑎᗪ ᗰY ᒪOᐯEᒪY IᑎᖴO ᗪᑌᗰᑭ ᗯᕼIᒪꇙT I ᖴIᑎᗪ TIᗰE...
+   ᕼOᑭEᖴᑌᒪᒪY ᖇEᗪOꀤᑎG ᗰY ᖇEᗩᗪᗰE ꇙOOᑎ, ꇙO ᗷEᗩᖇ ᗯꀤTᕼ ᗰE ᗩᑎᗪ ᗰY ᒪOᐯEᒪY ꀤᑎᖴO ᗪᑌᗰᑭ ᗯᕼꀤᒪꇙT ꀤ ᖴꀤᑎᗪ TꀤᗰE...
 </p>
 <p align="center">
    𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
