@@ -2,6 +2,12 @@
    <img width="1500" height="80" src="https://files.catbox.moe/ufnvek.jpg" />
 </p>
 <p align="center">
+   ᴛʜᴀɴᴋ ʏᴏᴜ ᴛᴏ ᴇᴠᴇʀʏᴏɴᴇ ᴛʜᴀᴛ ꜱɪɢɴᴇᴅ ᴍʏ ᴛʀᴇᴇ(ꜱ)-- ᴀʟʟ ᴏꜰ ᴛʜᴇᴍ ᴍᴇᴀɴᴛ ᴀ ʟᴏᴛ!! ɪ ʜᴏᴘᴇ ᴀʟʟ ᴏꜰ ᴛʜᴇ ᴍᴇꜱꜱᴀɢᴇꜱ ɪ ᴍᴀɴᴀɢᴇᴅ ᴛᴏ ꜱᴇɴᴅ ᴏᴜᴛ ʜᴇʟᴘᴇᴅ ᴍᴀᴋᴇ ʏᴏᴜ ꜱᴍɪʟᴇ ɪꜰ ʏᴏᴜ ɢᴏᴛ ᴏɴᴇ.
+   <p align="center">
+   ---
+</p>
+</p>
+<p align="center">
    ᕼOᑭEᖴᑌᒪᒪY ᖇEᗪOꀤᑎG ᗰY ᖇEᗩᗪᗰE ꇙOOᑎ, ꇙO ᗷEᗩᖇ ᗯꀤTᕼ ᗰE ᗩᑎᗪ ᗰY ᒪOᐯEᒪY ꀤᑎᖴO ᗪᑌᗰᑭ ᗯᕼꀤᒪꇙT ꀤ ᖴꀤᑎᗪ TꀤᗰE...
 </p>
 <p align="center">
