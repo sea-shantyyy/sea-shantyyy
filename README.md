@@ -16,7 +16,7 @@
 <div align="center">
 <details>
   <summary>
-    ┆Titles and Awards
+    ┆𝐓𝐢𝐭𝐥𝐞𝐬 𝐚𝐧𝐝 𝐀𝐰𝐚𝐫𝐝𝐬
   </summary>
 <div align= "center">
    -----------------------------------------
@@ -58,7 +58,7 @@
 <div align="center">
 <details>
   <summary>
-    ┆Identity/Constellic Info
+    ┆𝐈𝐝𝐞𝐧𝐭𝐢𝐭𝐲/𝐂𝐨𝐧𝐬𝐭𝐞𝐥𝐥𝐢𝐜 𝐈𝐧𝐟𝐨
   </summary>
 <div align= "center">
    -----------------------------------------
