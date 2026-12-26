@@ -3,9 +3,8 @@
 </p>
 <p align="center">
    ᴛʜᴀɴᴋ ʏᴏᴜ ᴛᴏ ᴇᴠᴇʀʏᴏɴᴇ ᴛʜᴀᴛ ꜱɪɢɴᴇᴅ ᴍʏ ᴛʀᴇᴇ(ꜱ)-- ᴀʟʟ ᴏꜰ ᴛʜᴇᴍ ᴍᴇᴀɴᴛ ᴀ ʟᴏᴛ!! ɪ ʜᴏᴘᴇ ᴀʟʟ ᴏꜰ ᴛʜᴇ ᴍᴇꜱꜱᴀɢᴇꜱ ɪ ᴍᴀɴᴀɢᴇᴅ ᴛᴏ ꜱᴇɴᴅ ᴏᴜᴛ ʜᴇʟᴘᴇᴅ ᴍᴀᴋᴇ ʏᴏᴜ ꜱᴍɪʟᴇ ɪꜰ ʏᴏᴜ ɢᴏᴛ ᴏɴᴇ.♡
-   <p align="center">
-   ---
-</p>
+<p align="center">
+   <a href="https://hits.sh/github.com/sea-shantyyy/"><img alt="Hits" src="https://hits.sh/github.com/sea-shantyyy.svg?label=%F0%9D%90%8F%F0%9D%90%96%F0%9D%90%8D%F0%9D%90%84%F0%9D%90%83&color=ab232d&labelColor=F7D100"/></a>
 </p>
 <p align="center">
    ᕼOᑭEᖴᑌᒪᒪY ᖇEᗪOꀤᑎG ᗰY ᖇEᗩᗪᗰE ꇙOOᑎ, ꇙO ᗷEᗩᖇ ᗯꀤTᕼ ᗰE ᗩᑎᗪ ᗰY ᒪOᐯEᒪY ꀤᑎᖴO ᗪᑌᗰᑭ ᗯᕼꀤᒪꇙT ꀤ ᖴꀤᑎᗪ TꀤᗰE...
