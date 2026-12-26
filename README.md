@@ -1,5 +1,5 @@
 <p align="center">
-   Hopefully redoing my readme soon, so bear with me and my lovely info dump whilst I find time...
+   𝐇𝐨𝐩𝐞𝐟𝐮𝐥𝐥𝐲 𝐫𝐞𝐝𝐨𝐢𝐧𝐠 𝐦𝐲 𝐫𝐞𝐚𝐝𝐦𝐞 𝐬𝐨𝐨𝐧, 𝐬𝐨 𝐛𝐞𝐚𝐫 𝐰𝐢𝐭𝐡 𝐦𝐞 𝐚𝐧𝐝 𝐦𝐲 𝐥𝐨𝐯𝐞𝐥𝐲 𝐢𝐧𝐟𝐨 𝐝𝐮𝐦𝐩 𝐰𝐡𝐢𝐥𝐬𝐭 𝐈 𝐟𝐢𝐧𝐝 𝐭𝐢𝐦𝐞...
 </p>
 <p align="center">
    𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
