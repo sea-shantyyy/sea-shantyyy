@@ -10,9 +10,7 @@ Hio, I'm Tela/Shanty! I also happily respond to Shedletsky, Telamon, Sevenless, 
 
 Please don't steal skins and ask to take inspo. If usually only play PT with friends, so if I'm not with anyone I'm most likely off-tab and w2i!
 
-I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I might be a little awkward if you're not already close.
-
-Games/Fandoms: I'm starting to get into dandy's world (I know I'm late to the party...) but I'm not really in the fandom, I just like the game and characters. I don't play forsaken as much anymore, I've sort of lost interest in playing it-- but I still love the characters and the lore. As for block tales... I'm waiting devs... where's my next chapter...
+I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I might be a little awkward if you're not already close. 𓂃 ࣪⋆🧣˚ ༘
 
 </p>
 </details>
