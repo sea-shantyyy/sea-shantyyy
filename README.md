@@ -1,7 +1,9 @@
 <p align="center">
    Redoing my readme soon, so bear with me and my lovely info dump...
 </p>
-
+<p align="center">
+   𓂃 ࣪⋆🧣˚ ༘
+</p>
 <p align="center">
    𓎢𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎟𓎡
 </p>
@@ -10,7 +12,7 @@ Hio, I'm Tela/Shanty! I also happily respond to Shedletsky, Telamon, Sevenless, 
 
 Please don't steal skins and ask to take inspo. If usually only play PT with friends, so if I'm not with anyone I'm most likely off-tab and w2i!
 
-I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I might be a little awkward if you're not already close. 𓂃 ࣪⋆🧣˚ ༘
+I'm pretty sociable, but if I don't know you please interact with caution! I love making new friends and moots but I might be a little awkward if you're not already close.
 
 </p>
 </details>
