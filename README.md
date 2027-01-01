@@ -1,5 +1,5 @@
 <p align="center">
-   <img width="1500" height="80" src="https://files.catbox.moe/349ngw.jpg" />
+   <img width="1500" height="100" src="https://files.catbox.moe/349ngw.jpg" />
 </p>
 <p align="center">
    ꜰᴏʟʟᴏᴡ ᴍʏ ʏᴜᴍᴇ ᴛɪᴋᴛᴏᴋ ᴀᴄᴄᴏᴜɴᴛ! ɪ ᴘᴏꜱᴛ ᴍʏ ᴀʀᴛ ᴛʜᴇʀᴇ ᴀɴᴅ ᴀᴍ ʟᴇᴀʀɴɪɴɢ ᴛᴏ ᴀɴɪᴍᴀᴛᴇ ♡ https://www.tiktok.com/@irises.top.secret?_r=1&_t=ZT-9Cfm5t8RZxm
@@ -82,5 +82,5 @@ I link less-so with 1x1x1x1, 11808, Slasher, Sans, Player, Blot and Noli, howeve
 
 
 <p align="center">
-   <img width="1500" height="80" src="https://files.catbox.moe/349ngw.jpg" />
+   <img width="1500" height="100" src="https://files.catbox.moe/349ngw.jpg" />
 </p>
