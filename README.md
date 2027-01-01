@@ -2,7 +2,7 @@
    <img width="1500" height="100" src="https://files.catbox.moe/349ngw.jpg" />
 </p>
 <p align="center">
-   ꜰᴏʟʟᴏᴡ ᴍʏ ʏᴜᴍᴇ ᴛɪᴋᴛᴏᴋ ᴀᴄᴄᴏᴜɴᴛ! ɪ ᴘᴏꜱᴛ ᴍʏ ᴀʀᴛ ᴛʜᴇʀᴇ ᴀɴᴅ ᴀᴍ ʟᴇᴀʀɴɪɴɢ ᴛᴏ ᴀɴɪᴍᴀᴛᴇ ♡ https://www.tiktok.com/@irises.top.secret?_r=1&_t=ZT-9Cfm5t8RZxm
+   ꜰᴏʟʟᴏᴡ ᴍʏ ʏᴜᴍᴇ ᴛɪᴋᴛᴏᴋ ᴀᴄᴄᴏᴜɴᴛ! ɪ ᴘᴏꜱᴛ ᴍʏ ᴀʀᴛ ᴛʜᴇʀᴇ ᴀɴᴅ ɪ'ᴍ ʟᴇᴀʀɴɪɴɢ ᴛᴏ ᴀɴɪᴍᴀᴛᴇ ♡ https://www.tiktok.com/@irises.top.secret?_r=1&_t=ZT-9Cfm5t8RZxm
 <p align="center">
    <a href="https://hits.sh/github.com/sea-shantyyy/"><img alt="Hits" src="https://hits.sh/github.com/sea-shantyyy.svg?label=%F0%9D%90%8F%F0%9D%90%96%F0%9D%90%8D%F0%9D%90%84%F0%9D%90%83&color=ab232d&labelColor=e8be44"/></a>
 </p>
